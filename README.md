@@ -1,4 +1,4 @@
-# Mega-Store_sales-dashboard
+# Retail-Store_sales-dashboard
 Power bi sales dashboard 
 To contribute to the success of a business by utilizing data analysis techniques, specifically focusing on Time Series Analysis, to provide valuable insights and accurate Sales forecasting.
 
